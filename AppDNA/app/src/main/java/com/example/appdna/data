@@ -1,0 +1,12 @@
+package com.example.appdna.data
+
+data class AppInfo(
+    val packageName: String,
+    val appName: String,
+    val versionName: String? = null,
+    val versionCode: Int? = null,
+    val installTime: Long? = null,
+    val updateTime: Long? = null,
+    val sizeBytes: Long? = null,
+    val permissions: List<String>? = null
+)
